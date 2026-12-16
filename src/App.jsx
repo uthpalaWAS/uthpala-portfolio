@@ -329,7 +329,7 @@ function App() {
 
               <a
                 className="button cv-button"
-                href="/project/Uthpala-Wickramarachchi-CV.pdf"
+                href="/projects/Uthpala-Wickramarachchi-CV.pdf"
                 download="Uthpala-Wickramarachchi-CV.pdf"
               >
                 Download CV <span>↓</span>
