@@ -406,23 +406,35 @@ function App() {
             <div>
 
               <p className="body-lg">
-                I'm a third-year Software Engineering undergraduate at SLIIT,
-                passionate about building practical software solutions and
-                exploring modern technologies.
+                I'm a Software Engineering undergraduate at SLIIT with a passion 
+                for web development and building creative, user-friendly software applications.
               </p>
 
               <p>
-                Most of my learning comes from hands-on academic and
-                collaborative projects, where I've had the opportunity to
-                work with different technologies, explore new tools, and
-                take on challenges beyond a single tech stack.
+                I enjoy working across both frontend and backend development, turning 
+                ideas into functional applications. I have hands-on experience with
+                technologies such as React.js, JavaScript, Node.js, Express.js, Java, 
+                Spring Boot, ASP.NET Core and databases including MongoDB, MySQL and 
+                PostgreSQL.
+
+                
               </p>
 
               <p>
-                I enjoy exploring new tools, collaborating on projects, and
-                learning how thoughtful engineering can solve everyday
-                problems. I'm currently looking for opportunities to grow
-                through real-world software development and contribute to a team.
+               Through academic and personal projects, I've gained practical experience 
+               in developing web applications, building REST APIs, managing databases 
+               and solving real-world problems through technology.
+              </p>
+
+              <p>
+                I'm continuously learning, improving my technical skills and exploring new 
+                technologies. I'm particularly interested in software engineering,full-stack development,
+                web development and I'm excited to gain industry experience, collaborate
+                with development teams and grow.
+              </p>
+              <p>
+                Currently open to Software Engineering, Web Development and Full Stack Development
+                internship opportunities.
               </p>
 
               <a
